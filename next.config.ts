@@ -5,6 +5,12 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
   },
+  // Dr. Joe's fundraising presentation is a self-contained HTML file he
+  // supplied (public/presentation/index.html). Serve it unchanged at
+  // /presentation — it's linked from his Constant Contact emails.
+  async rewrites() {
+    return [{ source: "/presentation", destination: "/presentation/index.html" }];
+  },
   async redirects() {
     return [
       // Support was folded into the Partner page — keep old links working.
