@@ -805,6 +805,71 @@ export const PARTNER = {
 };
 
 // ---------------------------------------------------------------------------
+// /giving-tuesday — a single-ask variant of /partner, built from the letter
+// Joe sent 2026-11-30 for GivingTuesday. Everything below is spread in from
+// PARTNER, so it carries all the same information (founding partner, vision,
+// impact, the burden, the future, Joe's personal invitation) — only the top
+// lead and the one-time tier ladder change, to feature $14 instead of
+// $10/$20. If /partner is ever replaced with this page, nothing is missing.
+// ---------------------------------------------------------------------------
+export const GIVING_TUESDAY = {
+  ...PARTNER,
+  eyebrow: "GivingTuesday",
+  title: "Would you give $14 today?",
+  lead: "A note from Joe for GivingTuesday — one simple ask, with room to give more if you'd like.",
+
+  // Joe's own letter, standing in for the generic "give a gift today" intro.
+  letter: {
+    eyebrow: "A note from Joe",
+    greeting: "Good morning,",
+    body: [
+      "Today is GivingTuesday, a day when people come together to support causes they care about. I have just one simple request.",
+      "If Morning with Jesus has encouraged you, would you consider giving $14 today to help Following The Leader continue sharing Jesus with others in the coming year?",
+      "Not everyone can make a large gift, but when many people give a little, it can make a real difference. Any gift would be appreciated.",
+    ],
+    closing: [
+      "Thank you for reading Morning with Jesus and for being part of this ministry. I am grateful for you.",
+    ],
+    signoff: "Joe",
+  },
+
+  give: {
+    ...PARTNER.give,
+    intro:
+      "Morning With Jesus goes out every weekday, and it is free to every person who reads it. This GivingTuesday, Joe is asking for $14 — but any gift, large or small, goes to the same work.",
+
+    // $14 leads, per Joe's letter. $10 steps aside for it; $25/$50 and the
+    // open "you choose" card are unchanged from /partner.
+    tiers: [
+      {
+        icon: "heart",
+        featured: true,
+        badge: "Today's ask",
+        price: "$14",
+        body: "A GivingTuesday gift of $14 helps keep Morning With Jesus free for every reader, in all 50 states, every weekday.",
+      },
+      {
+        icon: "people",
+        price: "$25",
+        body: "You help support the daily devotional and the outreach that encourages people in their walk with Jesus.",
+      },
+      {
+        icon: "book",
+        price: "$50",
+        body: "You help create the Bible studies and resources that equip pastors and strengthen local churches.",
+      },
+      {
+        icon: "cup",
+        custom: true,
+        price: "You choose",
+        cta: "Choose your amount",
+        body: "If God has put a different number on your heart, give whatever amount you decide.",
+      },
+    ],
+  },
+};
+
+// ---------------------------------------------------------------------------
 // /partner/invest — the major-gift page for the $125,000 campaign to produce
 // the Following the Leader 40-day study.
 //
