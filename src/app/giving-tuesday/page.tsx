@@ -9,7 +9,7 @@ import { GIVING_TUESDAY as PARTNER, SITE } from "@/config/site";
 export const metadata: Metadata = {
   title: "GivingTuesday — Following the Leader",
   description:
-    "A GivingTuesday note from Dr. Joe Pettigrew: would you give $14 today to help keep Morning With Jesus free for every reader?",
+    "A GivingTuesday note from Dr. Joe Pettigrew: please consider giving just $14 today, about five cents for each Morning With Jesus devotional.",
 };
 
 const svgProps = {
@@ -113,6 +113,18 @@ export default function GivingTuesdayPage() {
                 ))}
               </div>
               <p className="mt-5 font-display text-xl italic text-dawn-deep">{PARTNER.letter.signoff}</p>
+              <div className="mt-8 text-center">
+                <GiveButton
+                  frequency="One-time"
+                  amount="$14"
+                  ariaLabel="Give a one-time gift of $14"
+                  className="inline-flex items-center gap-2 rounded-full bg-dawn-deep px-8 py-3.5 text-[0.98rem] font-semibold text-white shadow-lg shadow-dawn-deep/25 transition-colors hover:bg-ink"
+                >
+                  Give $14 today
+                  <span aria-hidden>→</span>
+                </GiveButton>
+                <p className="mt-3 text-sm text-muted">Or choose any amount below.</p>
+              </div>
             </div>
           </Reveal>
         </div>
@@ -128,6 +140,7 @@ export default function GivingTuesdayPage() {
             </p>
             <GiveButton
               frequency="One-time"
+              amount="$14"
               className="mt-8 inline-flex items-center gap-2 rounded-full bg-dawn-deep px-8 py-3.5 text-[0.98rem] font-semibold text-white shadow-lg shadow-dawn-deep/25 transition-colors hover:bg-ink"
             >
               Give a gift now

@@ -815,20 +815,22 @@ export const PARTNER = {
 export const GIVING_TUESDAY = {
   ...PARTNER,
   eyebrow: "GivingTuesday",
-  title: "Would you give $14 today?",
-  lead: "A note from Joe for GivingTuesday — one simple ask, with room to give more if you'd like.",
+  title: "Please consider giving just $14 today",
+  lead: "That's about five cents for each Morning With Jesus devotional. Any amount helps.",
 
   // Joe's own letter, standing in for the generic "give a gift today" intro.
   letter: {
     eyebrow: "A note from Joe",
     greeting: "Good morning,",
     body: [
-      "Today is GivingTuesday, a day when people come together to support causes they care about. I have just one simple request.",
-      "If Morning with Jesus has encouraged you, would you consider giving $14 today to help Following The Leader continue sharing Jesus with others in the coming year?",
-      "Not everyone can make a large gift, but when many people give a little, it can make a real difference. Any gift would be appreciated.",
+      "Today is GivingTuesday, a National Day of Giving when people come together to support nonprofit causes they care about.",
+      "If Morning with Jesus has encouraged you this year, would you consider giving $14 today to help us continue to share Jesus with others in the coming year? This gift is equivalent to $0.05 per morning devotional.",
+      "A gift doesn’t have to be large to make a difference, especially when we give together.",
+      "Any gift would be appreciated, and by clicking below, you will help Morning with Jesus continue to spread God's Word each morning.",
     ],
     closing: [
-      "Thank you for reading Morning with Jesus and for being part of this ministry. I am grateful for you.",
+      "Thank you for reading Morning with Jesus and for being part of this ministry.",
+      "Thank you for letting Morning with Jesus be a small part of your day.",
     ],
     signoff: "Joe",
   },
@@ -846,7 +848,7 @@ export const GIVING_TUESDAY = {
         featured: true,
         badge: "Today's ask",
         price: "$14",
-        body: "A GivingTuesday gift of $14 helps keep Morning With Jesus free for every reader, in all 50 states, every weekday.",
+        body: "About five cents a morning. A GivingTuesday gift of $14 helps keep Morning With Jesus free for every reader, every weekday.",
       },
       {
         icon: "people",
